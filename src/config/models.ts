@@ -118,16 +118,16 @@ export const MODELS: Record<string, ModelConfig> = {
     acceptsImages: false,
     slug: "qwen3-coder-next"
   },
-  "z-ai/glm-5.3": {
-    id: "z-ai/glm-5.3",
-    name: "GLM 5.3",
+  "z-ai/glm-5.4": {
+    id: "z-ai/glm-5.4",
+    name: "GLM 5.4",
     provider: "Z.AI",
     description:
-      "El grande de Z.AI: un millón de tokens y razonamiento. Es de los caros del catálogo, y se nota en lo que resuelve.",
+      "El grande de Z.AI: pasa dos veces por las mismas capas para pensar más, un millón de tokens y ahora también ve imágenes. Caro, y pensado para programar casi cualquier cosa.",
     contextTokens: 1_048_576,
     tier: "premium",
-    acceptsImages: false,
-    slug: "glm-5-3"
+    acceptsImages: true,
+    slug: "glm-5-4"
   },
   "z-ai/glm-5.3-flash": {
     id: "z-ai/glm-5.3-flash",
@@ -194,6 +194,17 @@ export const MODELS: Record<string, ModelConfig> = {
     tier: "premium",
     acceptsImages: true,
     slug: "kimi-k2-5"
+  },
+  "stepfun/step-5": {
+    id: "stepfun/step-5",
+    name: "Step 5",
+    provider: "StepFun",
+    description:
+      "El tope de gama de StepFun para trabajos de varios pasos: un millón de tokens, ve imágenes, y su argumento es gastar la mitad de tokens por tarea.",
+    contextTokens: 1_048_576,
+    tier: "premium",
+    acceptsImages: true,
+    slug: "step-5"
   },
   "stepfun/step-3.7-flash": {
     id: "stepfun/step-3.7-flash",
@@ -310,9 +321,9 @@ export const MODELS: Record<string, ModelConfig> = {
     name: "MiniMax M3.1 Flash",
     provider: "MiniMax",
     description:
-      "El de MiniMax para programar y encadenar pasos: un millón de tokens y visión a precio intermedio.",
+      "El de MiniMax para programar y encadenar pasos: un millón de tokens y visión a precio bajo.",
     contextTokens: 1_048_576,
-    tier: "equilibrado",
+    tier: "economico",
     acceptsImages: true,
     slug: "minimax-m3-1-flash"
   },
@@ -354,7 +365,8 @@ export const TASKS: TaskConfig[] = [
       "bytedance-seed/seed-2-1-turbo",
       "moonshotai/kimi-k2.7-code",
       "minimax/minimax-m3.1-flash",
-      "z-ai/glm-5.3"
+      "z-ai/glm-5.4",
+      "stepfun/step-5"
     ]
   },
   {
@@ -378,7 +390,7 @@ export const TASKS: TaskConfig[] = [
     description: "Nombres, eslóganes, guiones y textos donde el tono es el encargo.",
     models: [
       "minimax/minimax-m3",
-      "z-ai/glm-5.3",
+      "z-ai/glm-5.4",
       "qwen/qwen4-max"
     ]
   },
@@ -403,7 +415,7 @@ export const TASKS: TaskConfig[] = [
     models: [
       "deepseek/deepseek-v4-pro",
       "qwen/qwen4-max",
-      "z-ai/glm-5.3",
+      "z-ai/glm-5.4",
       "moonshotai/kimi-k3.1-pro"
     ]
   },
@@ -416,7 +428,8 @@ export const TASKS: TaskConfig[] = [
       "qwen/qwen3.8-flash",
       "z-ai/glm-5.3-flash",
       "tencent/hy3",
-      "tencent/hy4"
+      "tencent/hy4",
+      "stepfun/step-5"
     ]
   },
   {
