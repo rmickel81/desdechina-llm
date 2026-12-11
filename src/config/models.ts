@@ -261,17 +261,6 @@ export const MODELS: Record<string, ModelConfig> = {
     acceptsImages: false,
     slug: "tencent-hunyuan-mt2-1-8b"
   },
-  "tencent/hy3": {
-    id: "tencent/hy3",
-    name: "Hunyuan 3",
-    provider: "Tencent",
-    description:
-      "El generalista barato de Tencent: mucho contexto por céntimos. Muy buena relación entre lo que cuesta y lo que cabe.",
-    contextTokens: 262_144,
-    tier: "economico",
-    acceptsImages: false,
-    slug: "tencent-hunyuan-3"
-  },
   "moonshotai/kimi-k3.1-pro": {
     id: "moonshotai/kimi-k3.1-pro",
     name: "Kimi K3.1 Pro",
@@ -427,7 +416,7 @@ export const TASKS: TaskConfig[] = [
     models: [
       "qwen/qwen3.8-flash",
       "z-ai/glm-5.3-flash",
-      "tencent/hy3",
+      "tencent/hy4-flash",
       "tencent/hy4",
       "stepfun/step-5"
     ]
