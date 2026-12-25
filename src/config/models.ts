@@ -140,17 +140,6 @@ export const MODELS: Record<string, ModelConfig> = {
     acceptsImages: true,
     slug: "glm-5-3-flash"
   },
-  "inclusionai/ling-3.0-flash": {
-    id: "inclusionai/ling-3.0-flash",
-    name: "Ling 3.0 Flash",
-    provider: "InclusionAI",
-    description:
-      "El más barato de todo el catálogo, y no por poco. Para volumen: muchas tareas pequeñas y parecidas.",
-    contextTokens: 262_144,
-    tier: "economico",
-    acceptsImages: false,
-    slug: "ling-3-0-flash"
-  },
   "bytedance-seed/seed-2-1-turbo": {
     id: "bytedance-seed/seed-2-1-turbo",
     name: "Seed 2.1 Turbo",
@@ -340,8 +329,7 @@ export const TASKS: TaskConfig[] = [
       "deepseek/deepseek-v4-pro",
       "qwen/qwen3.7-plus",
       "z-ai/glm-5.3-flash",
-      "tencent/hy4-flash",
-      "inclusionai/ling-3.0-flash"
+      "tencent/hy4-flash"
     ]
   },
   {
